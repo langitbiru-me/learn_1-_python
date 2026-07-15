@@ -112,7 +112,30 @@ print(f"User name is: {user['name']}")
 print(f"User role is: {user.get('role', 'guest')}")
 
 
-# nested dictionary
-student ={
-    "name"
-}
+# dictionary comprehension
+squared = {n: n**2 for n in range(1,6)}
+print(f"Squared numbers: {squared}")
+
+# unordered
+tags = {"python", "backend","api"}
+tags.add("django")
+
+print(f"Tags: {tags}")
+
+# remove
+tags.discard("api")
+print(f"Tags after remove : {tags}")
+
+# use set
+numbers = set([1,2,2,3,4,4,5])
+numbers.add(6)
+numbers.remove(2)
+print(f"numbers : {numbers}")
+
+# basic structure
+try:
+    result = 10/0
+except ZeroDivisionError:
+    print("cannot divide by zero")
+finally:
+    print("cleanup")
