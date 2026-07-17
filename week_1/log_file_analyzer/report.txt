@@ -1,0 +1,51 @@
+============================================================
+  LOG FILE ANALYSIS REPORT
+  Generated: 2026-07-15 14:38:57
+============================================================
+
+📊 SUMMARY
+  Total requests:  100
+  Parsed OK:       100
+  Total data sent: 0.17 MB
+  Error rate:      35.0%
+
+📈 STATUS CODES
+  200      57  ████████████████████████████████████████
+  201       8  ████████
+  401       7  ███████
+  404      20  ████████████████████
+  500       8  ████████
+
+🔧 HTTP METHODS
+  GET          65
+  POST         28
+  DELETE        7
+
+🔥 TOP 10 PATHS
+      18  /api/admin
+      18  /api/missing
+      17  /api/orders
+      12  /api/users
+      11  /static/app.js
+      10  /api/products
+       9  /
+       5  /api/login
+
+🌍 TOP 10 IPs
+      25  172.16.0.10
+      22  198.51.100.7
+      21  10.0.0.5
+      16  192.168.1.1
+      16  203.0.113.42
+
+❌ TOP ERROR PATHS (4xx/5xx)
+       6  /api/orders
+       6  /api/users
+       6  /api/admin
+       4  /static/app.js
+       4  /api/missing
+       4  /
+       3  /api/login
+       2  /api/products
+
+============================================================
