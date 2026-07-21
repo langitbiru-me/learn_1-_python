@@ -138,7 +138,6 @@ def handle_client(client_socket: socket.socket, client_address):
         client_socket.close()
 
 # ─── Main Server Loop ────────────────────────────────────────────
-
 def run_server(host: str = "0.0.0.0", port: int = 8080):
     server = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     server.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
